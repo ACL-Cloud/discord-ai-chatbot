@@ -1,0 +1,39 @@
+{
+  "name": "discord-ai-chatbot",
+  "version": "1.0.0",
+  "description": "Self-hosted Discord AI chatbot for OpenAI, Anthropic, Google Gemini or a local Ollama model: personas per channel, short memory, daily quotas per user and role, slash commands.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "ACLClouds (https://aclclouds.com)",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node index.js --check",
+    "lint": "node scripts/lint.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  },
+  "keywords": [
+    "discord ai chatbot",
+    "discord bot",
+    "chatgpt discord bot",
+    "ollama",
+    "openai",
+    "anthropic",
+    "gemini",
+    "discord.js"
+  ],
+  "homepage": "https://github.com/ACL-Cloud/discord-ai-chatbot#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ACL-Cloud/discord-ai-chatbot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ACL-Cloud/discord-ai-chatbot/issues"
+  }
+}

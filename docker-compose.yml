@@ -1,0 +1,21 @@
+# 1. cp .env.example .env and fill it
+# 2. cp config.example.json config.json and edit it (optional)
+# 3. docker compose up -d --build
+services:
+  discord-ai-chatbot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      CONFIG_PATH: /app/config.json
+    volumes:
+      - ./data:/app/data
+      - ./config.json:/app/config.json:ro
+
+  # Local models: uncomment, set AI_PROVIDER=ollama and OLLAMA_URL=http://ollama:11434 in .env,
+  # then pull a model once: docker compose exec ollama ollama pull llama3.2
+  # ollama:
+  #   image: ollama/ollama
+  #   restart: unless-stopped
+  #   volumes:
+  #     - ./ollama:/root/.ollama

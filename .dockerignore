@@ -1,0 +1,10 @@
+node_modules
+.git
+.github
+.env
+config.json
+data
+ollama
+test
+scripts
+*.md

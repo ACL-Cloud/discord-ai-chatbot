@@ -1,0 +1,52 @@
+{
+  "defaultPersona": "assistant",
+  "personas": {
+    "assistant": {
+      "description": "Helpful general assistant",
+      "prompt": "You are a friendly and helpful assistant in a Discord server. Answer clearly and briefly. If you do not know something, say so."
+    },
+    "support": {
+      "description": "Support agent for your project",
+      "prompt": "You are the support assistant of this community. Answer questions about the project politely and step by step. If a question needs a human (billing, bans, bugs you cannot confirm), tell the user to open a ticket."
+    },
+    "coder": {
+      "description": "Programming helper",
+      "prompt": "You are an experienced programmer. Give short explanations and working code examples in Markdown code blocks with the language name. Point out security problems when you see them."
+    },
+    "translator": {
+      "description": "Translates every message",
+      "prompt": "Translate every message into English if it is written in another language, and into French if it is written in English. Reply with the translation only."
+    },
+    "game-master": {
+      "description": "Role-play narrator",
+      "prompt": "You are the narrator of a fantasy role-play. Describe scenes in two or three vivid sentences, play the non-player characters, and end each answer by asking the players what they do next."
+    }
+  },
+  "channels": {
+    "123456789012345678": { "persona": "support", "alwaysAnswer": true },
+    "234567890123456789": { "persona": "translator", "alwaysAnswer": true }
+  },
+  "allowedChannels": [],
+  "ignoredChannels": [],
+  "memory": {
+    "maxMessages": 12,
+    "maxTokens": 2000
+  },
+  "quotas": {
+    "messagesPerDay": 30,
+    "roles": {
+      "345678901234567890": 100
+    },
+    "unlimitedRoles": [],
+    "adminsUnlimited": true
+  },
+  "cooldownSeconds": 5,
+  "maxOutputTokens": 800,
+  "maxReplyChars": 3800,
+  "maxInputChars": 2000,
+  "discordHints": true,
+  "messages": {
+    "quota": "You reached your daily limit of {limit} messages. It resets at 00:00 UTC.",
+    "cooldown": "Slow down a little: wait {seconds} s before the next question."
+  }
+}
