@@ -65,6 +65,8 @@ docker compose up -d --build
 docker compose logs -f
 ```
 
+L'état est gardé dans le volume Docker `ai-chatbot-data`. Pour le sauvegarder : `docker compose cp discord-ai-chatbot:/app/data/state.json ./state.json`.
+
 Le journal affiche `ready as VotreBot#1234 in N server(s)` une fois connecté. Les commandes slash sont enregistrées au démarrage : globalement par défaut (Discord peut mettre un moment à les afficher la première fois), ou tout de suite sur un serveur si vous renseignez `GUILD_ID`.
 
 ## Utilisation

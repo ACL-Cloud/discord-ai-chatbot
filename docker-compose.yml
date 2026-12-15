@@ -9,7 +9,8 @@ services:
     environment:
       CONFIG_PATH: /app/config.json
     volumes:
-      - ./data:/app/data
+      # Named volume: Docker creates it owned by the image's non-root user (a ./data bind mount would be root-owned and not writable).
+      - ai-chatbot-data:/app/data
       - ./config.json:/app/config.json:ro
 
   # Local models: uncomment, set AI_PROVIDER=ollama and OLLAMA_URL=http://ollama:11434 in .env,
@@ -19,3 +20,6 @@ services:
   #   restart: unless-stopped
   #   volumes:
   #     - ./ollama:/root/.ollama
+
+volumes:
+  ai-chatbot-data:

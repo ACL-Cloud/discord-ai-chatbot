@@ -65,6 +65,8 @@ docker compose up -d --build
 docker compose logs -f
 ```
 
+The state is kept in the `ai-chatbot-data` Docker volume. To back it up: `docker compose cp discord-ai-chatbot:/app/data/state.json ./state.json`.
+
 The log shows `ready as YourBot#1234 in N server(s)` when it is connected. Slash commands are registered at startup: globally by default (Discord can take a while to show them the first time), or instantly in one server if you set `GUILD_ID`.
 
 ## Using it
