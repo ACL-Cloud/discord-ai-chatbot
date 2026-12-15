@@ -192,6 +192,7 @@ Issues et pull requests bienvenues : gardez une seule dépendance et ajoutez un 
 
 - [minecraft-discord-bot](https://github.com/ACL-Cloud/minecraft-discord-bot) : statut d'un serveur Minecraft, whitelist et RCON depuis Discord
 - [discord-ticket-bot](https://github.com/ACL-Cloud/discord-ticket-bot) : tickets de support avec boutons, formulaires et transcriptions
+- [discord-giveaway-bot](https://github.com/ACL-Cloud/discord-giveaway-bot) : concours avec participation par bouton, rôles et âge de compte requis, participations bonus et tirages équitables
 
 ## Héberger
 
