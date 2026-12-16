@@ -193,6 +193,7 @@ Issues and pull requests are welcome: keep the single dependency, add a test wit
 - [minecraft-discord-bot](https://github.com/ACL-Cloud/minecraft-discord-bot): Minecraft server status, whitelist and RCON from Discord
 - [discord-ticket-bot](https://github.com/ACL-Cloud/discord-ticket-bot): support tickets with buttons, forms and transcripts
 - [discord-giveaway-bot](https://github.com/ACL-Cloud/discord-giveaway-bot): giveaways with button entries, role and account-age requirements, bonus entries and fair draws
+- [discord-verification-bot](https://github.com/ACL-Cloud/discord-verification-bot): image captcha verification, welcome messages, kick of unverified members and raid mode on join floods
 
 ## Hosting
 
